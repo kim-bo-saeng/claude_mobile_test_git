@@ -1,0 +1,5 @@
+# 소형 LLM 챗봇 의존성
+transformers>=4.44.0
+torch>=2.2.0
+accelerate>=0.30.0
+sentencepiece>=0.2.0
